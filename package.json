@@ -1,0 +1,14 @@
+{
+  "name": "smokefree",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rauch-Tuner — eine Werkbank für ein Modul: das Zählen von Zigaretten",
+  "scripts": {
+    "dev": "wrangler dev --persist-to \"${TMPDIR:-/tmp}/smokefree-lokal\"",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.127.1"
+  }
+}
