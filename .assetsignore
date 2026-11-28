@@ -1,0 +1,20 @@
+# Was nicht ausgeliefert wird. Alles Uebrige ist Absicht: dieses Repo ist
+# ohne Build-Schritt lesbar, und genau das soll es auch im Netz sein.
+.git
+.gitattributes
+.githooks
+.gitignore
+.wrangler
+.assetsignore
+node_modules
+wrangler.jsonc
+.dev.vars
+package.json
+package-lock.json
+README.md
+PLAN.md
+STAND.md
+LINK.local
+*.local
+daten
+export
